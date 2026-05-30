@@ -1,0 +1,6 @@
+# Streamlit Community Cloud 배포용 (Python 3.11~3.13)
+streamlit==1.58.0
+pandas==3.0.3
+altair==6.1.0
+pyarrow==24.0.0
+numpy==2.4.6

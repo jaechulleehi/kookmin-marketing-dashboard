@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 가상환경/로컬 전용
+.gh_auth.log
+
+# OS
+.DS_Store
+__MACOSX/
+
+# 원본 압축
+raw.zip
+
+# 참고: data/raw, data/processed/*.parquet 는 배포를 위해 커밋합니다.
+#       (Streamlit Cloud에서 앱이 바로 데이터를 읽을 수 있도록)
+
+# Claude Code 로컬 설정
+.claude/
